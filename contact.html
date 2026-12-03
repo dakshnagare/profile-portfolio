@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Daksh Nagare about projects, learning, or collaboration.">
+  <meta name="theme-color" content="#10243a">
+  <title>Contact | Daksh Nagare</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Daksh Nagare home">Daksh Nagare</a>
+    <nav aria-label="Main navigation"><ul class="nav-list">
+      <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li><li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul></nav>
+  </div></header>
+  <main id="main" class="container page-content">
+    <header class="page-heading"><p class="eyebrow">Let's connect</p><h1>Contact me</h1><p>Use the form below to send a message. All fields marked “required” must be completed.</p></header>
+    <form class="contact-form" action="#" method="post">
+      <div class="form-field">
+        <label for="name">Your name <span aria-hidden="true">*</span></label>
+        <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-help">
+        <small id="name-help">Enter your first and last name.</small>
+      </div>
+      <div class="form-field">
+        <label for="email">Email address <span aria-hidden="true">*</span></label>
+        <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-help">
+        <small id="email-help">Use an email address where I can reply.</small>
+      </div>
+      <div class="form-field">
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" type="text" autocomplete="off">
+      </div>
+      <div class="form-field">
+        <label for="message">Message <span aria-hidden="true">*</span></label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+      </div>
+      <button class="button" type="submit">Send message</button>
+      <p class="form-note" id="form-note">Demo form: connect a server-side form handler before publishing to receive messages.</p>
+    </form>
+  </main>
+  <footer class="site-footer"><div class="container"><p>© 2026 Daksh Nagare.</p></div></footer>
+</body>
+</html>
